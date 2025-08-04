@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #F5F5F7;
+    padding: 20px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.card {
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+.large {
+    grid-column: span 2;
+}
+
+.purple {
+    background: #7B61FF;
+    color: white;
+}
+
+.beige {
+    background: #FCEED2;
+    color: #333;
+}
+
+.yellow {
+    background: #FFD700;
+    color: #333;
+}
+
+.lavender {
+    background: #E6D8FC;
+    color: #333;
+}
+
+.white {
+    background: white;
+    color: black;
+}
+
+h2, h3 {
+    margin-bottom: 10px;
+}
+
+.highlight {
+    color: #FFD700;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    background: #FFCC4D;
+    color: black;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.chat-box {
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.chat-box .ai-response {
+    color: gray;
+    font-style: italic;
+}
+
+.graph {
+    margin-top: 10px;
+}
+
+.bar-chart {
+    width: 100%;
+    height: 50px;
+    background: #7B61FF;
+    border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}

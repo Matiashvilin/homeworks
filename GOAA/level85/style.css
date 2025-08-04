@@ -1,0 +1,35 @@
+body {
+    background: #1e1e1e;
+    color: white;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  .keys {
+    display: flex;
+    gap: 20px;
+  }
+  
+  .key {
+    padding: 30px;
+    border: 2px solid white;
+    border-radius: 10px;
+    cursor: pointer;
+    user-select: none;
+    transition: all 0.1s ease;
+  }
+  
+  .key:active {
+    transform: scale(1.1);
+    background: #333;
+  }
+  
+  .premium {
+    background: gold;
+    color: black;
+    font-weight: bold;
+  }
+  

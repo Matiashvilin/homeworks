@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #E0ECFF;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.card {
+    background: #fff;
+    padding: 20px;
+    width: 350px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.illustration img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+h2 {
+    margin: 15px 0;
+    color: #333;
+}
+
+p {
+    color: #777;
+    font-size: 14px;
+}
+
+.plan {
+    display: flex;
+    align-items: center;
+    background: #F7F9FF;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+.icon {
+    font-size: 24px;
+    margin-right: 10px;
+}
+
+.plan-details {
+    flex-grow: 1;
+    text-align: left;
+}
+
+.plan-details strong {
+    display: block;
+    color: #333;
+}
+
+.plan-details p {
+    font-size: 13px;
+    color: #777;
+}
+
+.change {
+    color: #1F7CFF;
+    font-size: 13px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.payment-btn {
+    background: #1F7CFF;
+    color: #fff;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.payment-btn:hover {
+    background: #005AE6;
+}
+
+.cancel {
+    display: block;
+    color: #777;
+    font-size: 14px;
+    margin-top: 10px;
+    text-decoration: none;
+}
+
+.cancel:hover {
+    color: #333;
+}

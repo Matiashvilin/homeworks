@@ -1,0 +1,109 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+
+.container {
+    background: white;
+    width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+
+.header {
+    padding: 20px;
+    text-align: center;
+}
+
+.header h2 {
+    color: #2a7d7d;
+    margin-bottom: 10px;
+}
+
+.guarantee {
+    color: #92c83e;
+    font-weight: bold;
+}
+
+.description {
+    color: #7a7a7a;
+    font-size: 14px;
+}
+
+/* Content Section */
+.content {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Subscription Box */
+.subscription {
+    background: #30b0b0;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.subscription h3 {
+    margin: 0;
+}
+
+.price {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.price span {
+    font-size: 14px;
+}
+
+.access {
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.sign-up {
+    background: #f9e900;
+    color: #333;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.sign-up:hover {
+    background: #e3d700;
+}
+
+
+.why-us {
+    background: #3eb7b7;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.why-us h3 {
+    margin-top: 0;
+}
+
+.why-us ul {
+    list-style: none;
+    padding: 0;
+    font-size: 14px;
+}
+
+.why-us ul li {
+    margin: 5px 0;
+}

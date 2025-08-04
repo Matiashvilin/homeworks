@@ -1,0 +1,31 @@
+body {
+    margin: 0;
+    background: linear-gradient(to right, #74ebd5, #acb6e5);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .container {
+    width: 80vw;
+    height: 80vh;
+    border: 3px dashed #fff;
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+  }
+  
+  #box {
+    width: 50px;
+    height: 50px;
+    background-color: #ff6b81;
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: 10px;
+    transition: top 0.1s ease, left 0.1s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  }
+  
